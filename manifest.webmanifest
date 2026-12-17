@@ -1,0 +1,24 @@
+{
+  "id": "./",
+  "name": "LAV — Life Assistance",
+  "short_name": "LAV",
+  "display": "standalone",
+  "start_url": "./",
+  "scope": "./",
+  "background_color": "#050812",
+  "theme_color": "#080e23",
+  "icons": [
+    {
+      "src": "./icon192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any"
+    }
+  ]
+}
